@@ -1,0 +1,23 @@
+:root {
+  --main-color: #501580;
+  --section-background-color: #f8f0f0;
+  --section-background-2-color: #deb7fd;
+  --font-awesome: "Font Awesome 7 Free";
+}
+
+.athkar .container {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 20px;
+  padding: 50px 20px;
+}
+
+.athkar .container .thikr {
+  background: var(--section-background-color);
+  color: var(--main-color);
+  padding: 20px;
+  border-radius: 21px;
+  border: 1px solid var(--main-color);
+  text-align: center;
+  font-size: 18px;
+}
