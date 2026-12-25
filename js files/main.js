@@ -252,7 +252,14 @@ mode.addEventListener("click", () => {
   }
 });
 
-mode.click();
-localStorage.setItem("mode", "darkMode");
+if (
+  localStorage.getItem("mode") == null ||
+  localStorage.getItem("mode") == "darkMode"
+)
+  mode.click();
 
-if (localStorage.getItem("mode") == "lightMode") mode.click();
+if (localStorage.getItem("mode") == "lightMode") {
+  mode.click();
+  mode.click();
+}
+
