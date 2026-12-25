@@ -7,6 +7,7 @@
     <link rel="stylesheet" href="css files/all.min.css" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="" />
+    <link rel="stylesheet" href="css files/shared.css" />
     <link rel="stylesheet" href="css files/main.css" />
     <link
       href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;700#038;display=swap"
@@ -17,18 +18,22 @@
   <body>
     <header>
       <div class="container">
-        <a href="index.html" class="button-1">
+        <a href="index.html" class="button-1 active">
           <i class="fa-solid fa-house"></i>
           الرئيسية
         </a>
         <div class="center">
-          <div class="button-2">الإحصائيات</div>
-          <div class="button-2">
+          <a href="html files/settings.html" class="button-2">
+            <i class="fa-solid fa-gear"></i>إعدادات
+          </a>
+
+          <a href="html files/athkar.html" class="button-2">
             <i class="fa-solid fa-mosque"></i>
             الأذكار
-          </div>
+          </a>
         </div>
-        <p>اللهم اجعلني من الذاكرين الشاكرين</p>
+        <span class="mode"><i class="fa-solid fa-moon"></i></span>
+        <!-- <p>اللهم اجعلني من الذاكرين الشاكرين</p> -->
       </div>
     </header>
 
@@ -40,12 +45,17 @@
             أذكار المقترحة
           </h3>
           <div class="content">
-            <div class="text"><!-- أستغفر الله العظيم واتوب اليه --></div>
+            <section class="text">
+              <!-- أستغفر الله العظيم واتوب اليه -->
+            </section>
             <div class="choose">
               <span class="choose-button right">
                 <i class="fa-solid fa-chevron-right"></i>
               </span>
-              <span class="button-1">إختيار عشوائي</span>
+              <span class="button-1">
+                <i class="fa-solid fa-shuffle"></i>
+                إختيار عشوائي
+              </span>
               <span class="choose-button left">
                 <i class="fa-solid fa-chevron-left"></i>
               </span>
@@ -64,6 +74,7 @@
               <p>طريقة العد</p>
               <p class="howToCount">33</p>
               <p class="">100</p>
+              <p class=""><i class="fa-solid fa-infinity"></i></p>
             </div>
             <img src="pic/moving-mesbaha.png" alt="" />
             <div class="count">0</div>
@@ -81,7 +92,7 @@
 
         <section class="wirdy">
           <h3>
-            <i class="fa-solid fa-mosque"></i>
+            <i class="fa-solid fa-bookmark"></i>
             وردي يومي
           </h3>
           <div class="content">
@@ -108,6 +119,6 @@
         </section>
       </div>
     </main>
-    <script src="js/main.js"></script>
+    <script src="js files/main.js"></script>
   </body>
 </html>
